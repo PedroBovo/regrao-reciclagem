@@ -1,0 +1,10 @@
+# Site estático: o Netlify publica esta pasta como está, sem build.
+[build]
+  publish = "."
+
+# Enquanto o site usar nome e dados de exemplo, fica fora do Google e do Bing.
+# Quando estiver com os dados reais e domínio próprio, apague este bloco.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
