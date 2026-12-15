@@ -1,0 +1,5 @@
+# Cloudflare Pages: cabeçalhos do site.
+# Enquanto o site usar dados de exemplo, fica fora do Google e do Bing.
+# Quando estiver com os dados reais, apague as 2 linhas abaixo.
+/*
+  X-Robots-Tag: noindex, nofollow
