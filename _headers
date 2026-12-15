@@ -1,5 +1,5 @@
 # Cloudflare Pages: cabeçalhos do site.
-# Enquanto o site usar dados de exemplo, fica fora do Google e do Bing.
-# Quando estiver com os dados reais, apague as 2 linhas abaixo.
-/*
+# O nexplastic.com.br pode aparecer no Google.
+# Só a cópia em nexplastic.pages.dev fica fora, para não aparecer duplicada.
+https://nexplastic.pages.dev/*
   X-Robots-Tag: noindex, nofollow
